@@ -11,7 +11,6 @@ LABEL maintainer="Thelamer"
 
 # title
 ENV TITLE=Ardour \
-    NO_GAMEPAD=true \
     PIXELFLUX_WAYLAND=true
 
 RUN \
